@@ -18,8 +18,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
-###index.html
-~~~
+index.html
+~~~html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -66,7 +66,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 </html>
 ~~~
 script.js
-~~~
+~~~css
 const exprEl = document.getElementById('expression');
 const resultEl = document.getElementById('result');
 
@@ -201,7 +201,7 @@ document.addEventListener('keydown', e => {
 update();
 ~~~
 style.css
-~~~
+~~~javascript
 :root{--bg1:#1b1f3b;--bg2:#3a1c71;--panel:#12152b;--key:#262b52;--keyhover:#323867;--op:#ff9f1c;--clear:#e63946;--eq:#2ec4b6;--text:#fff}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text)}
