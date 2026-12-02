@@ -230,9 +230,10 @@ h1{margin:0 0 14px;font-size:20px;text-align:center;letter-spacing:3px;text-tran
 
 
 ## OUTPUT
-<img width="941" height="897" alt="Screenshot 2026-12-02 180059" src="https://github.com/user-attachments/assets/b9597490-0aaa-4038-99d0-0e0c4f5018a4" />
+<img width="846" height="921" alt="image" src="https://github.com/user-attachments/assets/7a5511a8-e9a0-4b28-8569-4344c4692dc3"/>
+<img width="858" height="938" alt="Screenshot 2026-12-02 181747" src="https://github.com/user-attachments/assets/770c4eaa-2cb5-46d3-945f-dce80e06ae40" />
 
-<img width="917" height="892" alt="image" src="https://github.com/user-attachments/assets/82d4ae65-a6e7-43ba-83cf-1fdd83200347" />
+
 
 
 ## RESULT
